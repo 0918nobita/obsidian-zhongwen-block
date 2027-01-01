@@ -11,7 +11,6 @@ const { text }: Props = $props();
 <style scoped>
     span {
         display: inline-block;
-        padding-left: 1px;
-        padding-right: 1px;
+        padding-inline: var(--zhongwen-block-character-padding, 1px);
     }
 </style>
