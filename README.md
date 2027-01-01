@@ -48,6 +48,19 @@ When `true`, each pinyin will be displayed from the beginning.
 
 ![Reading view (Always show)](images/reading-view-always-show.png)
 
+### Character spacing
+
+The plugin adds 1px of padding on each side of a character or a run of non-Chinese text.
+To remove this padding in both `zh-cn` and `zh-hk` blocks, enable the following CSS snippet in Obsidian:
+
+```css
+body {
+    --zhongwen-block-character-padding: 0px;
+}
+```
+
+A pronunciation wider than its character still takes up space so adjacent annotations do not overlap.
+
 ## Attribution
 
 - Zhongwen Block depends on [pinyin-pro](https://github.com/zh-lx/pinyin-pro) in order to convert Chinese into pinyin.

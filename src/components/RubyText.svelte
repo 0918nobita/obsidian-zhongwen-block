@@ -13,8 +13,7 @@ const { origin, romanization }: Props = $props();
     ruby {
         display: inline-flex;
         flex-direction: column-reverse;
-        padding-left: 1px;
-        padding-right: 1px;
+        padding-inline: var(--zhongwen-block-character-padding, 1px);
         align-items: center;
     }
 
